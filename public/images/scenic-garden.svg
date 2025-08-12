@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-label="Window view onto a tranquil garden path">
+  <defs><linearGradient id="garden-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e0f2fe"/><stop offset="100%" stop-color="#f0fdf4"/></linearGradient></defs>
+  <rect width="1400" height="520" fill="#e5e7eb"/>
+  <g transform="translate(40,40)">
+    <rect width="1320" height="440" rx="16" fill="white" stroke="#d1d5db" stroke-width="6"/>
+    <line x1="660" y1="40" x2="660" y2="480" stroke="#e5e7eb" stroke-width="6"/>
+    <line x1="0" y1="220" x2="1320" y2="220" stroke="#e5e7eb" stroke-width="6"/>
+    <rect x="14" y="14" width="1292" height="412" fill="url(#garden-sky)"/>
+    <g opacity="0.9">
+      <circle cx="220" cy="330" r="42" fill="#86efac"/><rect x="205" y="288" width="18" height="60" fill="#22c55e" />
+      <circle cx="420" cy="320" r="36" fill="#86efac"/><rect x="405" y="282" width="16" height="54" fill="#22c55e" />
+      <circle cx="980" cy="330" r="44" fill="#86efac"/><rect x="966" y="288" width="20" height="64" fill="#22c55e" />
+    </g>
+    <path d="M60,390 C280,360 560,372 660,380 C860,396 1080,384 1260,392" stroke="#10b981" stroke-width="14" fill="none" opacity="0.6"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-label="Window view onto a seaside with gentle waves">
+  <defs><linearGradient id="sea-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#bae6fd"/><stop offset="100%" stop-color="#ffffff"/></linearGradient></defs>
+  <rect width="1400" height="520" fill="#e5e7eb"/>
+  <g transform="translate(40,40)">
+    <rect width="1320" height="440" rx="16" fill="white" stroke="#d1d5db" stroke-width="6"/>
+    <line x1="660" y1="40" x2="660" y2="480" stroke="#e5e7eb" stroke-width="6"/>
+    <line x1="0" y1="220" x2="1320" y2="220" stroke="#e5e7eb" stroke-width="6"/>
+    <rect x="14" y="14" width="1292" height="110" fill="url(#sea-sky)" />
+    <rect x="14" y="124" width="1292" height="130" fill="#7dd3fc" />
+    <rect x="14" y="254" width="1292" height="172" fill="#fde68a" />
+    <circle cx="160" cy="70" r="26" fill="#facc15" opacity="0.9"/>
+    <path d="M14,240 C220,220 330,232 520,240 C710,248 900,234 1100,240 C1200,243 1250,242 1306,246" stroke="#0284c7" stroke-width="8" fill="none" opacity="0.7"/>
+  </g>
+</svg>
